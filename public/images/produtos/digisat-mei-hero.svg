@@ -1,0 +1,103 @@
+<svg viewBox="0 0 1200 600" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#e0f2fe;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#cffafe;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <rect width="1200" height="600" fill="url(#bgGrad)"/>
+  
+  <!-- Desk -->
+  <rect x="200" y="320" width="600" height="20" fill="#8b7355" stroke="#5a4a3a" stroke-width="2" rx="4"/>
+  
+  <!-- Desk legs -->
+  <rect x="220" y="340" width="15" height="120" fill="#8b7355" stroke="#5a4a3a" stroke-width="1" rx="2"/>
+  <rect x="755" y="340" width="15" height="120" fill="#8b7355" stroke="#5a4a3a" stroke-width="1" rx="2"/>
+  
+  <!-- Monitor -->
+  <rect x="300" y="200" width="180" height="120" fill="#1f2937" stroke="#111827" stroke-width="2" rx="4"/>
+  <rect x="315" y="215" width="150" height="90" fill="#60a5fa"/>
+  <line x1="325" y1="230" x2="440" y2="230" stroke="#ffffff" stroke-width="1" opacity="0.5"/>
+  <line x1="325" y1="242" x2="440" y2="242" stroke="#ffffff" stroke-width="1" opacity="0.5"/>
+  <line x1="325" y1="254" x2="440" y2="254" stroke="#ffffff" stroke-width="1" opacity="0.5"/>
+  <line x1="325" y1="266" x2="435" y2="266" stroke="#ffffff" stroke-width="1" opacity="0.5"/>
+  <line x1="325" y1="278" x2="440" y2="278" stroke="#ffffff" stroke-width="1" opacity="0.5"/>
+  <line x1="325" y1="290" x2="430" y2="290" stroke="#ffffff" stroke-width="1" opacity="0.5"/>
+  
+  <!-- Monitor stand -->
+  <rect x="370" y="320" width="60" height="20" fill="#6b4423" stroke="#5a3a23" stroke-width="1" rx="2"/>
+  
+  <!-- Keyboard -->
+  <rect x="320" y="350" width="140" height="30" fill="#333333" stroke="#222222" stroke-width="1" rx="2"/>
+  <g opacity="0.6">
+    <circle cx="330" cy="360" r="2" fill="#666666"/>
+    <circle cx="345" cy="360" r="2" fill="#666666"/>
+    <circle cx="360" cy="360" r="2" fill="#666666"/>
+    <circle cx="375" cy="360" r="2" fill="#666666"/>
+    <circle cx="335" cy="373" r="2" fill="#666666"/>
+    <circle cx="350" cy="373" r="2" fill="#666666"/>
+    <circle cx="365" cy="373" r="2" fill="#666666"/>
+  </g>
+  
+  <!-- Mouse -->
+  <ellipse cx="485" cy="365" rx="20" ry="30" fill="#333333" stroke="#222222" stroke-width="1"/>
+  <circle cx="485" cy="355" r="5" fill="#666666"/>
+  
+  <!-- Person sitting at desk -->
+  <!-- Chair -->
+  <circle cx="600" cy="280" r="30" fill="#e53e3e" stroke="#c53030" stroke-width="2"/>
+  <rect x="585" y="310" width="30" height="20" fill="#c53030" rx="3"/>
+  
+  <!-- Body -->
+  <ellipse cx="600" cy="260" rx="25" ry="35" fill="#2563eb" stroke="#1e40af" stroke-width="2"/>
+  
+  <!-- Arms -->
+  <path d="M 575 250 Q 540 240 530 280" fill="none" stroke="#f5d5a8" stroke-width="12" stroke-linecap="round"/>
+  <path d="M 625 250 Q 660 240 670 280" fill="none" stroke="#f5d5a8" stroke-width="12" stroke-linecap="round"/>
+  
+  <!-- Hands -->
+  <circle cx="530" cy="285" r="8" fill="#f5d5a8" stroke="#d4a574" stroke-width="1"/>
+  <circle cx="670" cy="285" r="8" fill="#f5d5a8" stroke="#d4a574" stroke-width="1"/>
+  
+  <!-- Head -->
+  <circle cx="600" cy="210" r="20" fill="#f5d5a8" stroke="#d4a574" stroke-width="1"/>
+  
+  <!-- Hair -->
+  <path d="M 580 195 Q 600 175 620 195 Q 615 180 600 180 Q 585 180 580 195" fill="#8b6f47" stroke="none"/>
+  
+  <!-- Face features -->
+  <circle cx="595" cy="205" r="2" fill="#1f2937"/>
+  <circle cx="605" cy="205" r="2" fill="#1f2937"/>
+  <path d="M 600 215 Q 600 220 598 222" fill="none" stroke="#1f2937" stroke-width="1.5" stroke-linecap="round"/>
+  
+  <!-- Papers/Documents on desk -->
+  <rect x="500" y="310" width="70" height="50" fill="#ffffff" stroke="#d1d5db" stroke-width="1" rx="2"/>
+  <line x1="510" y1="325" x2="560" y2="325" stroke="#6b7280" stroke-width="1"/>
+  <line x1="510" y1="335" x2="560" y2="335" stroke="#6b7280" stroke-width="1"/>
+  <line x1="510" y1="345" x2="550" y2="345" stroke="#6b7280" stroke-width="1"/>
+  
+  <!-- Coffee cup -->
+  <rect x="600" y="305" width="35" height="40" fill="#ffffff" stroke="#d1d5db" stroke-width="1" rx="3"/>
+  <path d="M 635 315 Q 645 320 642 330" fill="none" stroke="#d1d5db" stroke-width="2" stroke-linecap="round"/>
+  <ellipse cx="617.5" cy="310" rx="15" ry="5" fill="#8b6f47" opacity="0.8"/>
+  
+  <!-- Notebook/Tablet -->
+  <rect x="670" y="305" width="90" height="60" fill="#e5e7eb" stroke="#9ca3af" stroke-width="1" rx="3"/>
+  <rect x="675" y="310" width="80" height="50" fill="#f3f4f6" stroke="#d1d5db" stroke-width="1" rx="2"/>
+  
+  <!-- Decorative elements: graphs/chart icon -->
+  <g transform="translate(750, 250)">
+    <rect x="0" y="0" width="150" height="100" fill="#f0f9ff" stroke="#0284c7" stroke-width="2" rx="6"/>
+    <text x="75" y="25" text-anchor="middle" font-size="14" font-weight="bold" fill="#0284c7">Relatórios MEI</text>
+    <path d="M 20 70 L 30 55 L 40 60 L 50 40 L 60 50 L 70 35 L 80 45" fill="none" stroke="#0284c7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="10" y1="75" x2="130" y2="75" stroke="#0284c7" stroke-width="1" stroke-dasharray="2,2"/>
+  </g>
+  
+  <!-- Floor -->
+  <rect x="0" y="540" width="1200" height="60" fill="#e5e7eb" stroke="#d1d5db" stroke-width="2"/>
+  
+  <!-- Shadow -->
+  <ellipse cx="600" cy="550" rx="400" ry="25" fill="rgba(0,0,0,0.1)"/>
+</svg>
