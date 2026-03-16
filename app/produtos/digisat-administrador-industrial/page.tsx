@@ -279,6 +279,52 @@ export default function DigisatAdministradorIndustrial() {
                     </ul>
                 </div>
             </section>
+
+            {/* VÍDEO DEMO */}
+            <section id="video-demo" className="py-16 md:py-20 bg-white dark:bg-gray-950">
+                <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+                    <h2 className="text-4xl font-bold text-gray-900 dark:text-white mb-4">
+                        Veja o NOME-DO-SOFTWARE na prática
+                    </h2>
+
+                    <p className="text-lg text-gray-700 dark:text-gray-400 mb-12 leading-relaxed max-w-3xl">
+                        Assista a uma apresentação do NOME-DO-SOFTWARE e veja como a plataforma ajuda na rotina de CLIENTES-ALVO.
+                    </p>
+
+                    <div
+                        className="relative w-full overflow-hidden rounded-lg shadow-lg"
+                        style={{ paddingBottom: '56.25%' }}
+                    >
+                        <iframe
+                            className="absolute inset-0 w-full h-full"
+                            src="https://www.youtube.com/embed/ID-DO-VIDEO-NOME-DO-SOFTWARE"
+                            title="Demonstração NOME-DO-SOFTWARE"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                            allowFullScreen
+                        />
+                    </div>
+                </div>
+            </section>
+
+            {/* CTA FINAL */}
+            <section className="py-16 md:py-20 bg-gradient-to-r from-blue-600 to-blue-800 dark:from-blue-900 dark:to-blue-950 text-white">
+                <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                    <h2 className="text-4xl md:text-5xl font-bold mb-6">
+                        Pronto para implementar o Sistema Administrador Industrial DigiSat?
+                    </h2>
+
+                    <p className="text-xl text-blue-100 mb-10 max-w-3xl mx-auto leading-relaxed">
+                        Se você precisa de um sistema de gestão industrial completo, o Sistema Administrador Industrial DigiSat, com implantação e suporte da RDS SISTEMAS, é a solução ideal. Entre em contato para uma demonstração personalizada.
+                    </p>
+
+                    <Link
+                        href="/contato"
+                        className="inline-block bg-white text-blue-600 dark:bg-gray-100 dark:text-blue-900 px-10 py-4 rounded-lg font-bold text-lg hover:bg-blue-50 dark:hover:bg-gray-200 transition-colors"
+                    >
+                        Falar com a RDS SISTEMAS
+                    </Link>
+                </div>
+            </section>
         </main>
     );
 }

@@ -112,12 +112,12 @@ export default function Produtos() {
     return (
         <main>
             {/* Seção título geral */}
-            <section className="max-w-6xl mx-auto px-4 py-10 md:py-16">
+            <section className="max-w-5xl mx-auto px-5 sm:px-5 lg:px-20 py-32 md:py-28">
                 <h1 className="text-5xl md:text-6xl font-bold text-gray-900 dark:text-white mb-6">
                     Tecnologia Inteligente para a Gestão do seu Negócio
                 </h1>
                 <p className="text-xl text-gray-700 dark:text-gray-300 max-w-4xl leading-relaxed">
-                    Soluções em sistemas para quem quer mais controle e menos complicação.
+                    {/*Soluções em sistemas para quem quer mais controle e menos complicação.*/}
                 </p>
             </section>
 

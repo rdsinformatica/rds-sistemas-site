@@ -16,7 +16,7 @@ export default function Header() {
     ];
 
     return (
-        <header className="bg-white dark:bg-gray-900 border-b border-gray-200 dark:border-gray-700">
+        <header className="fixed top-0 left-0 right-0 z-50 bg-[#020617]/70 backdrop-blur-sm border-b border-white/5">
             <nav className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
                 <div className="flex justify-between items-center">
                     {/* Logo */}
@@ -40,7 +40,7 @@ export default function Header() {
                             <li key={link.href}>
                                 <Link
                                     href={link.href}
-                                    className="text-gray-700 dark:text-gray-300 hover:text-blue-600 dark:hover:text-blue-400 transition-colors"
+                                    className="text-white hover:text-blue-300 transition-colors"
                                 >
                                     {link.label}
                                 </Link>
@@ -49,7 +49,7 @@ export default function Header() {
                         <li>
                             <Link
                                 href="/contato"
-                                className="bg-blue-600 dark:bg-blue-500 text-white px-4 py-2 rounded-lg hover:bg-blue-700 dark:hover:bg-blue-600 transition-colors"
+                                className="bg-blue-600 text-white px-4 py-2 rounded-full shadow-[0_0_18px_rgba(37,99,235,0.8)] hover:bg-blue-500 hover:shadow-[0_0_26px_rgba(59,130,246,1)] transition-all"
                             >
                                 Contato
                             </Link>
@@ -58,7 +58,7 @@ export default function Header() {
 
                     {/* Botão menu mobile */}
                     <button
-                        className="md:hidden text-gray-700 dark:text-gray-300 hover:text-blue-600 dark:hover:text-blue-400"
+                        className="md:hidden text-white hover:text-blue-300"
                         onClick={() => setMenuAberto((aberto) => !aberto)}
                         aria-label="Abrir menu"
                     >
@@ -98,13 +98,13 @@ export default function Header() {
 
                 {/* Menu mobile dropdown */}
                 {menuAberto && (
-                    <div className="md:hidden mt-4 border-t border-gray-200 dark:border-gray-700 pt-4">
+                    <div className="md:hidden mt-4 border-t border-[#1f2937] pt-4">
                         <ul className="flex flex-col gap-3">
                             {links.map((link) => (
                                 <li key={link.href}>
                                     <Link
                                         href={link.href}
-                                        className="block text-gray-700 dark:text-gray-300 hover:text-blue-600 dark:hover:text-blue-400 transition-colors"
+                                        className="block text-white hover:text-blue-300 transition-colors"
                                         onClick={() => setMenuAberto(false)}
                                     >
                                         {link.label}
@@ -114,7 +114,7 @@ export default function Header() {
                             <li>
                                 <Link
                                     href="/contato"
-                                    className="block bg-blue-600 dark:bg-blue-500 text-white px-4 py-2 rounded-lg text-center hover:bg-blue-700 dark:hover:bg-blue-600 transition-colors"
+                                    className="block bg-blue-600 text-white px-4 py-2 rounded-full text-center shadow-[0_0_18px_rgba(37,99,235,0.8)] hover:bg-blue-500 hover:shadow-[0_0_26px_rgba(59,130,246,1)] transition-all"
                                     onClick={() => setMenuAberto(false)}
                                 >
                                     Contato
