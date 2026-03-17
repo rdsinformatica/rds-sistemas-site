@@ -3,14 +3,14 @@ import Link from 'next/link';
 import BannerCarousel from '../components/BannerCarousel';
 
 export const metadata: Metadata = {
-    title: 'RDS SISTEMAS – Sobre a nossa empresa',
+    title: 'RDS SISTEMAS – Empresa de Automação Comercial e Software PDV',
     description:
-        'Conheça a RDS SISTEMAS: automação comercial e desenvolvimento de software com sede no Rio de Janeiro/RJ e atuação em todo o Brasil.',
+        'Conheça a RDS SISTEMAS, empresa de automação comercial e desenvolvimento de software PDV com sede no Rio de Janeiro e atuação em todo o Brasil.',
     keywords: 'RDS Sistemas, automação comercial, software PDV, Rio de Janeiro',
     openGraph: {
-        title: 'RDS SISTEMAS – Sobre a nossa empresa',
+        title: 'RDS SISTEMAS – Empresa de Automação Comercial e Software PDV',
         description:
-            'Conheça a RDS SISTEMAS: automação comercial e desenvolvimento de software com sede no Rio de Janeiro/RJ e atuação em todo o Brasil.',
+            'Conheça a RDS SISTEMAS, empresa de automação comercial e desenvolvimento de software PDV com sede no Rio de Janeiro e atuação em todo o Brasil.',
     },
 };
 

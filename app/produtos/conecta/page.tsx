@@ -3,11 +3,11 @@ import Image from 'next/image';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-    title: 'Conecta DigiSat – Site e e-commerce para impulsionar o seu negócio',
-    description: 'Plataforma para criar site institucional ou loja virtual com templates, cálculos de frete, pagamentos e integração. Revenda autorizada RDS SISTEMAS.',
+    title: 'Conecta DigiSat – Site e e-commerce para impulsionar o seu negócio | RDS SISTEMAS',
+    description: 'Plataforma para criar site institucional ou loja virtual com templates, cálculos de frete, pagamentos e integração para pequenos e médios negócios.',
     keywords: 'Conecta DigiSat, site institucional, e-commerce, plataforma de loja virtual, RDS SISTEMAS',
     openGraph: {
-        title: 'Conecta DigiSat – Site e e-commerce para impulsionar o seu negócio',
+        title: 'Conecta DigiSat – Site e e-commerce para impulsionar o seu negócio | RDS SISTEMAS',
         description: 'Alavanque suas vendas com site ou e-commerce profissional via Conecta DigiSat.',
     },
 };

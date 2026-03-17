@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-    title: "Contato - RDS SISTEMAS",
+    title: 'Contato e Suporte Técnico em Automação Comercial | RDS SISTEMAS',
     description:
-        "Fale com a RDS SISTEMAS para suporte, orçamentos e implantação de soluções em automação comercial e sistemas de gestão.",
+        'Fale com a RDS SISTEMAS: suporte técnico em automação comercial, dúvidas sobre sistemas PDV, orçamentos e implantação em supermercados, lojas e outros negócios.',
 };
 
 export default function ContatoPage() {

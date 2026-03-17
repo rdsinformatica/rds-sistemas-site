@@ -1,11 +1,11 @@
 import { Metadata } from 'next';
 
 export const metadata: Metadata = {
-    title: 'Serviços - Sua Empresa',
-    description: 'Conheça os serviços profissionais oferecidos pela Sua Empresa.',
+    title: 'Serviços em Automação Comercial, PDV e Suporte Técnico | RDS SISTEMAS',
+    description: 'Implantação de automação comercial, configuração de PDV, emissão fiscal (NFC-e, NFe, SAT) e suporte técnico especializado para o seu comércio com a RDS SISTEMAS.',
     openGraph: {
-        title: 'Serviços - Sua Empresa',
-        description: 'Conheça os serviços profissionais oferecidos pela Sua Empresa.',
+        title: 'Serviços em Automação Comercial, PDV e Suporte Técnico | RDS SISTEMAS',
+        description: 'Implantação de automação comercial, configuração de PDV, emissão fiscal (NFC-e, NFe, SAT) e suporte técnico especializado para o seu comércio com a RDS SISTEMAS.',
     },
 };
 

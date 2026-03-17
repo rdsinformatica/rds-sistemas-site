@@ -2,11 +2,11 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-    title: 'Downloads - Sua Empresa',
-    description: 'Faça download de documentações, guias e recursos da Sua Empresa.',
+    title: 'Downloads de Sistemas e Atualizações | RDS SISTEMAS',
+    description: 'Área de downloads oficiais da RDS SISTEMAS: instaladores, atualizações, manuais e arquivos de suporte para sistemas de automação comercial.',
     openGraph: {
-        title: 'Downloads - Sua Empresa',
-        description: 'Faça download de documentações, guias e recursos da Sua Empresa.',
+        title: 'Downloads de Sistemas e Atualizações | RDS SISTEMAS',
+        description: 'Área de downloads oficiais da RDS SISTEMAS: instaladores, atualizações, manuais e arquivos de suporte para sistemas de automação comercial.',
     },
 };
 

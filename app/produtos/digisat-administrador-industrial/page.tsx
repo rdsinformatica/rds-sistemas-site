@@ -3,11 +3,11 @@ import Image from 'next/image';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-    title: 'Sistema Administrador Industrial DigiSat - Gestão completa para pequenas e médias indústrias',
-    description: 'Administrador Industrial DigiSat: ERP para indústrias com foco em produção, custos, rastreabilidade e integração total. Revenda autorizada RDS SISTEMAS.',
+    title: 'Sistema Administrador Industrial DigiSat - Gestão completa para pequenas e médias indústrias | RDS SISTEMAS',
+    description: 'Administrador Industrial DigiSat: ERP para indústrias com foco em produção, custos, rastreabilidade e integração total.',
     keywords: 'Administrador Industrial, DigiSat, ERP industrial, gestão de produção, RDS SISTEMAS',
     openGraph: {
-        title: 'Sistema Administrador Industrial DigiSat - Gestão completa para pequenas e médias indústrias',
+        title: 'Sistema Administrador Industrial DigiSat - Gestão completa para pequenas e médias indústrias | RDS SISTEMAS',
         description: 'Administrador Industrial DigiSat: ERP para indústrias com foco em produção, custos, rastreabilidade e integração total.',
     },
 };

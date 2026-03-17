@@ -3,12 +3,12 @@ import Image from 'next/image';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-    title: 'Sistema Comercial DigiSat - Organização e Agilidade para o Comércio',
-    description: 'Sistema Comercial DigiSat: gestão completa para comércios com controle de estoque, PDV, vendas e financeiro. Revenda autorizada RDS SISTEMAS.',
+    title: 'Sistema Comercial DigiSat - Organização e Agilidade para o Comércio | RDS SISTEMAS',
+    description: 'Sistema Comercial DigiSat: gestão para comércios com controle de estoque, PDV, vendas e financeiro, ideal para lojas e varejistas.',
     keywords: 'Sistema Comercial, DigiSat, PDV, controle de estoque, gestão comercial, RDS SISTEMAS',
     openGraph: {
-        title: 'Sistema Comercial DigiSat - Organização e Agilidade para o Comércio',
-        description: 'Sistema Comercial DigiSat: gestão completa para comércios com controle de estoque, PDV, vendas e financeiro.',
+        title: 'Sistema Comercial DigiSat - Organização e Agilidade para o Comércio | RDS SISTEMAS',
+        description: 'Sistema Comercial DigiSat: gestão para comércios com controle de estoque, PDV, vendas e financeiro, ideal para lojas e varejistas.',
     },
 };
 

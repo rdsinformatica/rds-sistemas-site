@@ -3,9 +3,9 @@ import Link from 'next/link';
 import BannerCarousel from './components/BannerCarousel';
 
 export const metadata: Metadata = {
-  title: 'RDS SISTEMAS - Automação Comercial e Software PDV',
+  title: 'RDS SISTEMAS - Automação Comercial, Software PDV e Equipamentos',
   description:
-    'Soluções completas em automação comercial, PDV, NFC-e/NFe/SAT e equipamentos para supermercados, farmácias, materiais de construção e muito mais. Atendimento em todo o Brasil.',
+    'Automação comercial completa: software PDV, emissão fiscal (NFC-e, NFe, SAT) e equipamentos para supermercados, lojas, farmácias e outros comércios. RDS SISTEMAS do Rio de Janeiro para todo o Brasil.',
   keywords:
     'automação comercial, PDV, NFC-e, NFe, SAT, software, equipamentos, RDS Sistemas',
 };
@@ -15,7 +15,7 @@ export default function Home() {
     '/banners/home/banner1.png',
     '/banners/home/banner2.png',
     '/banners/home/banner3.png',
-    '/banners/home/banner41.png',
+    '/banners/home/banner4.png',
   ];
 
   return (

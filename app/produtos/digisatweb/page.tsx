@@ -3,12 +3,12 @@ import Image from 'next/image';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-    title: 'Sistema DigiSatWeb - Gestão web para empresas que querem crescer',
-    description: 'DigiSatWeb: sistema 100% web para controlar tarefas administrativas com qualidade, agilidade e versatilidade. Revenda autorizada RDS SISTEMAS.',
+    title: 'Sistema DigiSatWeb - Gestão web para empresas que querem crescer | RDS SISTEMAS',
+    description: 'DigiSatWeb: sistema 100% web para controlar tarefas administrativas, estoque e finanças em empresas que querem operar de qualquer lugar.',
     keywords: 'DigiSatWeb, sistema web, gestão online, RDS SISTEMAS',
     openGraph: {
-        title: 'Sistema DigiSatWeb - Gestão web para empresas que querem crescer',
-        description: 'DigiSatWeb: sistema 100% web para controlar tarefas administrativas com qualidade, agilidade e versatilidade.',
+        title: 'Sistema DigiSatWeb - Gestão web para empresas que querem crescer | RDS SISTEMAS',
+        description: 'DigiSatWeb: sistema 100% web para controlar tarefas administrativas, estoque e finanças em empresas que querem operar de qualquer lugar.',
     },
 };
 

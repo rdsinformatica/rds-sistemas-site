@@ -3,13 +3,13 @@ import Image from 'next/image';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-    title: 'SoftClínica - Sistema de Gestão para Clínicas e Consultórios',
+    title: 'SoftClínica - Sistema de Gestão para Clínicas e Consultórios | RDS SISTEMAS',
     description:
-        'SoftClínica: sistema completo para gestão de clínicas e consultórios com agenda integrada, prontuários digitais, financeiro e WhatsApp. Revenda autorizada RDS SISTEMAS.',
+        'SoftClínica: sistema completo para gestão de clínicas e consultórios com agenda integrada, prontuários digitais, financeiro e WhatsApp, ideal para médicos e clínicas de pequeno e médio porte.',
     keywords:
         'SoftClínica, sistema clínica, gestão consultório, agenda integrada, prontuário digital, RDS SISTEMAS',
     openGraph: {
-        title: 'SoftClínica - Sistema de Gestão para Clínicas e Consultórios',
+        title: 'SoftClínica - Sistema de Gestão para Clínicas e Consultórios | RDS SISTEMAS',
         description:
             'SoftClínica: sistema completo para gestão de clínicas e consultórios com agenda integrada, prontuários digitais, financeiro e WhatsApp.',
     },

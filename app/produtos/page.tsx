@@ -1,5 +1,12 @@
+import type { Metadata } from 'next';
 import Link from "next/link";
 import Image from "next/image";
+
+export const metadata: Metadata = {
+    title: 'Sistemas e Equipamentos de Automação Comercial | RDS SISTEMAS',
+    description:
+        'Sistemas DigiSat para automação comercial e equipamentos de PDV: impressoras térmicas, leitores de código de barras, gavetas de dinheiro e muito mais para o seu comércio.',
+};
 
 export default function Produtos() {
     const sistemas = [

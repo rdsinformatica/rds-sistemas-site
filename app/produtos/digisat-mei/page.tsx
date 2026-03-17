@@ -3,12 +3,12 @@ import Image from 'next/image';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-    title: 'Sistema MEI DigiSat - Gestão Simples para Microempreendedores',
-    description: 'Sistema MEI DigiSat: solução completa de gestão para microempreendedores com controle de vendas, estoque e finanças. Revenda autorizada RDS SISTEMAS.',
+    title: 'Sistema MEI DigiSat - Gestão Simples para Microempreendedores | RDS SISTEMAS',
+    description: 'Sistema MEI DigiSat: solução de gestão para microempreendedores, com controle de vendas, estoque e finanças em um único sistema.',
     keywords: 'Sistema MEI, DigiSat, microempreendedor, gestão PDV, RDS SISTEMAS',
     openGraph: {
-        title: 'Sistema MEI DigiSat - Gestão Simples para Microempreendedores',
-        description: 'Sistema MEI DigiSat: solução completa de gestão para microempreendedores com controle de vendas, estoque e finanças.',
+        title: 'Sistema MEI DigiSat - Gestão Simples para Microempreendedores | RDS SISTEMAS',
+        description: 'Sistema MEI DigiSat: solução de gestão para microempreendedores, com controle de vendas, estoque e finanças em um único sistema.',
     },
 };
 

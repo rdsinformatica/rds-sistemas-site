@@ -3,12 +3,12 @@ import Image from 'next/image';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-    title: 'Sistema Gerencial DigiSat - Gestão completa para empresas em crescimento',
-    description: 'Sistema Gerencial DigiSat: ferramenta administrativa que integra retaguarda, frente de caixa e serviços para comércios em rede. Revenda autorizada RDS SISTEMAS.',
+    title: 'Sistema Gerencial DigiSat - Gestão completa para empresas em crescimento | RDS SISTEMAS',
+    description: 'Sistema Gerencial DigiSat: ferramenta administrativa para comércios em rede, com retaguarda, frente de caixa e serviços integrados.',
     keywords: 'Sistema Gerencial, DigiSat, gestão comercial, PDV, retaguarda, RDS SISTEMAS',
     openGraph: {
-        title: 'Sistema Gerencial DigiSat - Gestão completa para empresas em crescimento',
-        description: 'Sistema Gerencial DigiSat: ferramenta administrativa que integra retaguarda, frente de caixa e serviços para comércios em rede.',
+        title: 'Sistema Gerencial DigiSat - Gestão completa para empresas em crescimento | RDS SISTEMAS',
+        description: 'Sistema Gerencial DigiSat: ferramenta administrativa para comércios em rede, com retaguarda, frente de caixa e serviços integrados.',
     },
 };
 

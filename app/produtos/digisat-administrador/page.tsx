@@ -3,12 +3,12 @@ import Image from 'next/image';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-    title: 'Sistema Administrador DigiSat - Visão completa e controle total da sua empresa',
-    description: 'Sistema Administrador DigiSat: solução de gestão empresarial robusta para empresas com matriz/filial, financeiro, estoque, fiscal e módulos setoriais. Revenda autorizada RDS SISTEMAS.',
+    title: 'Sistema Administrador DigiSat - Visão completa e controle total da sua empresa | RDS SISTEMAS',
+    description: 'Sistema Administrador DigiSat: gestão empresarial para empresas com matriz/filial, controle fiscal e módulos setoriais, com suporte da RDS SISTEMAS.',
     keywords: 'Sistema Administrador, DigiSat, gestão empresarial, matriz filial, controle fiscal, RDS SISTEMAS',
     openGraph: {
-        title: 'Sistema Administrador DigiSat - Visão completa e controle total da sua empresa',
-        description: 'Sistema Administrador DigiSat: solução de gestão empresarial robusta para empresas com matriz/filial, financeiro, estoque, fiscal e módulos setoriais.',
+        title: 'Sistema Administrador DigiSat - Visão completa e controle total da sua empresa | RDS SISTEMAS',
+        description: 'Sistema Administrador DigiSat: gestão empresarial para empresas com matriz/filial, controle fiscal e módulos setoriais, com suporte da RDS SISTEMAS.',
     },
 };
 
