@@ -50,6 +50,8 @@ export default function RootLayout({
       >
         <div className="flex flex-col min-h-screen">
           <Header />
+          {/* Espaço para compensar o header fixo */}
+          <div className="h-20 md:h-24" aria-hidden="true" />
           <main className="flex-1">{children}</main>
           <Footer />
         </div>

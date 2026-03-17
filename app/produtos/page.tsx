@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
-import Link from "next/link";
-import Image from "next/image";
+import Link from 'next/link';
+import Image from 'next/image';
+import BannerCarousel from '../components/BannerCarousel';
 
 export const metadata: Metadata = {
     title: 'Sistemas e Equipamentos de Automação Comercial | RDS SISTEMAS',
@@ -9,6 +10,8 @@ export const metadata: Metadata = {
 };
 
 export default function Produtos() {
+    const bannerImages = ['/banners/produtos/banner1.png'];
+
     const sistemas = [
         {
             imagem: '/images/produtos/sofclinicas/img1.png',
@@ -117,22 +120,31 @@ export default function Produtos() {
     ];
 
     return (
-        <main>
-            {/* Seção título geral */}
-            <section className="max-w-5xl mx-auto px-5 sm:px-5 lg:px-20 py-32 md:py-28">
-                <h1 className="text-5xl md:text-6xl font-bold text-gray-900 dark:text-white mb-6">
-                    Tecnologia Inteligente para a Gestão do seu Negócio
-                </h1>
-                <p className="text-xl text-gray-700 dark:text-gray-300 max-w-4xl leading-relaxed">
-                    {/*Soluções em sistemas para quem quer mais controle e menos complicação.*/}
-                </p>
+        <main className="w-full pt-20 md:pt-1 bg-[#020617]">
+            {/* ============ BANNER CAROUSEL (FULL WIDTH) ============ */}
+            <section className="w-screen">
+                <BannerCarousel images={bannerImages} />
             </section>
 
-            {/* Seção grid de sistemas DigiSat */}
+            {/* ============ SEÇÃO 1: TÍTULO INTRODUTÓRIO ============ */}
+            <section className="bg-[#021526] pt-16 md:pt-20 pb-12 md:pb-16 border-b border-[#1f2937]">
+                <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+                    <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-6">
+                        Soluções em sistemas e equipamentos para o seu negócio
+                    </h1>
+                    <p className="text-lg md:text-xl text-gray-300 max-w-3xl leading-relaxed">
+                        Conheça os sistemas DigiSat, SoftClínica e nossas soluções
+                        em equipamentos de automação comercial, pensados para dar
+                        mais controle, produtividade e segurança fiscal ao seu comércio.
+                    </p>
+                </div>
+            </section>
+
+            {/* ============ SEÇÃO 2: GRID DE SISTEMAS ============ */}
             <section className="py-16 md:py-20 bg-slate-50 dark:bg-gray-900">
                 <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
                     <h2 className="text-4xl font-bold text-gray-900 dark:text-white mb-4">
-                        Soluções em sistemas para quem quer mais controle e menos complicação
+                        Sistemas para quem quer mais controle e menos complicação
                     </h2>
                     <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-8 mt-8">
                         {sistemas.map((s, idx) => (
@@ -162,7 +174,7 @@ export default function Produtos() {
                                                 key={i}
                                                 className="flex items-start text-gray-700 dark:text-gray-400 text-sm"
                                             >
-                                                <span className="inline-block w-2 h-2 bg-blue-600 dark:bg-blue-400 rounded-full mr-3 mt-1.5 flex-shrink-0"></span>
+                                                <span className="inline-block w-2 h-2 bg-blue-600 dark:bg-blue-400 rounded-full mr-3 mt-1.5 flex-shrink-0" />
                                                 <span>{b}</span>
                                             </li>
                                         ))}
@@ -180,34 +192,36 @@ export default function Produtos() {
                 </div>
             </section>
 
-            {/* Seção Equipamentos de automação e informática */}
+            {/* ============ SEÇÃO 3: EQUIPAMENTOS DE AUTOMAÇÃO ============ */}
             <section className="py-16 md:py-20 bg-white dark:bg-gray-950">
                 <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
                     <h2 className="text-4xl font-bold text-gray-900 dark:text-white mb-4">
                         Equipamentos de automação e informática
                     </h2>
                     <p className="text-lg text-gray-700 dark:text-gray-400 mb-6">
-                        Além dos sistemas de gestão, a RDS SISTEMAS também trabalha com a venda de equipamentos de automação comercial e informática, garantindo compatibilidade e desempenho no ponto de venda.
+                        Além dos sistemas de gestão, a RDS SISTEMAS também trabalha
+                        com a venda de equipamentos de automação comercial e informática,
+                        garantindo compatibilidade e desempenho no ponto de venda.
                     </p>
                     <ul className="space-y-2 ml-4">
                         <li className="flex items-start text-gray-700 dark:text-gray-400 text-base">
-                            <span className="inline-block w-2 h-2 bg-blue-600 dark:bg-blue-400 rounded-full mr-3 mt-1.5 flex-shrink-0"></span>
+                            <span className="inline-block w-2 h-2 bg-blue-600 dark:bg-blue-400 rounded-full mr-3 mt-1.5 flex-shrink-0" />
                             Impressoras fiscais e não-fiscais
                         </li>
                         <li className="flex items-start text-gray-700 dark:text-gray-400 text-base">
-                            <span className="inline-block w-2 h-2 bg-blue-600 dark:bg-blue-400 rounded-full mr-3 mt-1.5 flex-shrink-0"></span>
+                            <span className="inline-block w-2 h-2 bg-blue-600 dark:bg-blue-400 rounded-full mr-3 mt-1.5 flex-shrink-0" />
                             Leitores de código de barras
                         </li>
                         <li className="flex items-start text-gray-700 dark:text-gray-400 text-base">
-                            <span className="inline-block w-2 h-2 bg-blue-600 dark:bg-blue-400 rounded-full mr-3 mt-1.5 flex-shrink-0"></span>
+                            <span className="inline-block w-2 h-2 bg-blue-600 dark:bg-blue-400 rounded-full mr-3 mt-1.5 flex-shrink-0" />
                             Gavetas de dinheiro
                         </li>
                         <li className="flex items-start text-gray-700 dark:text-gray-400 text-base">
-                            <span className="inline-block w-2 h-2 bg-blue-600 dark:bg-blue-400 rounded-full mr-3 mt-1.5 flex-shrink-0"></span>
+                            <span className="inline-block w-2 h-2 bg-blue-600 dark:bg-blue-400 rounded-full mr-3 mt-1.5 flex-shrink-0" />
                             Computadores, monitores e terminais de atendimento
                         </li>
                         <li className="flex items-start text-gray-700 dark:text-gray-400 text-base">
-                            <span className="inline-block w-2 h-2 bg-blue-600 dark:bg-blue-400 rounded-full mr-3 mt-1.5 flex-shrink-0"></span>
+                            <span className="inline-block w-2 h-2 bg-blue-600 dark:bg-blue-400 rounded-full mr-3 mt-1.5 flex-shrink-0" />
                             Equipamentos de rede e periféricos em geral
                         </li>
                     </ul>

@@ -19,7 +19,7 @@ export default function Home() {
   ];
 
   return (
-    <main className="w-full pt-20 md:pt-24 bg-[#020617]">
+    <main className="w-full pt-8 md:pt-1 bg-[#020617]">
       {/* ============ BANNER CAROUSEL (FULL WIDTH) ============ */}
       <section className="w-screen">
         <BannerCarousel images={bannerImages} />
