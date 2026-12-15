@@ -251,11 +251,11 @@ export default function DigisatAdministrador() {
             <section id="video-demo" className="py-16 md:py-20 bg-white dark:bg-gray-950">
                 <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
                     <h2 className="text-4xl font-bold text-gray-900 dark:text-white mb-4">
-                        Veja o NOME-DO-SOFTWARE na prática
+                        Veja o Sistema Administrador DigiSat na prática
                     </h2>
 
                     <p className="text-lg text-gray-700 dark:text-gray-400 mb-12 leading-relaxed max-w-3xl">
-                        Assista a uma apresentação do NOME-DO-SOFTWARE e veja como a plataforma ajuda na rotina de CLIENTES-ALVO.
+                        Assista a uma apresentação do Sistema Administrador DigiSat e veja como a plataforma ajuda na rotina de seu comércio.
                     </p>
 
                     <div
@@ -264,8 +264,8 @@ export default function DigisatAdministrador() {
                     >
                         <iframe
                             className="absolute inset-0 w-full h-full"
-                            src="https://www.youtube.com/embed/ID-DO-VIDEO-NOME-DO-SOFTWARE"
-                            title="Demonstração NOME-DO-SOFTWARE"
+                            src="https://www.youtube.com/embed/63TkgJt0axU"
+                            title="Demonstração Sistema Administrador DigiSat"
                             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
                             allowFullScreen
                         />

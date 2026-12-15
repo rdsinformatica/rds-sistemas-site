@@ -246,25 +246,14 @@ export default function DigisatGerencial() {
             <section id="video-demo" className="py-16 md:py-20 bg-white dark:bg-gray-950">
                 <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
                     <h2 className="text-4xl font-bold text-gray-900 dark:text-white mb-4">
-                        Veja o NOME-DO-SOFTWARE na prática
+                        Veja o Sistema Gerencial DigiSat na prática
                     </h2>
 
                     <p className="text-lg text-gray-700 dark:text-gray-400 mb-12 leading-relaxed max-w-3xl">
-                        Assista a uma apresentação do NOME-DO-SOFTWARE e veja como a plataforma ajuda na rotina de CLIENTES-ALVO.
+                        Assista a uma apresentação do Sistema Gerencial DigiSat e veja como a plataforma ajuda na rotina de seu comércio.
                     </p>
 
-                    <div
-                        className="relative w-full overflow-hidden rounded-lg shadow-lg"
-                        style={{ paddingBottom: '56.25%' }}
-                    >
-                        <iframe
-                            className="absolute inset-0 w-full h-full"
-                            src="https://www.youtube.com/embed/ID-DO-VIDEO-NOME-DO-SOFTWARE"
-                            title="Demonstração NOME-DO-SOFTWARE"
-                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                            allowFullScreen
-                        />
-                    </div>
+                    <a href="https://www.youtube.com/channel/UCbJpuj1Py8zFuN-neT6STOA" target="_blank" rel="noopener noreferrer" className="inline-block bg-blue-600 text-white px-8 py-3 rounded-full font-semibold hover:bg-blue-500 transition-colors">▶ Vídeos oficiais da DigiSat no YouTube</a>
                 </div>
             </section>
 

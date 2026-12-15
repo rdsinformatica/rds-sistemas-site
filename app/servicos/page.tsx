@@ -31,13 +31,13 @@ export default function Servicos() {
         {
             title: 'Suporte e Manutenção',
             description:
-                'Suporte técnico 24/7 com manutenção preventiva e corretiva.',
+                'Suporte técnico remoto em horário comercial, com manutenção preventiva e corretiva.',
             icon: '🔧',
         },
         {
             title: 'Treinamento e Capacitação',
             description:
-                'Programas de treinamento para sua equipe com certificação.',
+                'Treinamento da sua equipe na implantação e no uso do sistema.',
             icon: '📚',
         },
         {

@@ -34,10 +34,10 @@ export default function Home() {
             </h1>
 
             <p className="text-lg md:text-xl text-gray-300 mb-8 leading-relaxed">
-              A RDS SISTEMAS, do Rio de Janeiro para todo o Brasil, oferece
-              soluções completas em automação comercial, PDV, emissão de
-              NFC-e/NFe/SAT, além da venda de equipamentos e desenvolvimento de
-              sistemas sob medida para o seu negócio.
+              A RDS SISTEMAS é revenda autorizada DigiSat, do Rio de Janeiro para
+              todo o Brasil: implantação, configuração, treinamento e suporte
+              técnico remoto dos sistemas DigiSat, além da venda de equipamentos
+              de automação e do nosso aplicativo Salão Sync.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4 mb-8">
@@ -202,13 +202,14 @@ export default function Home() {
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="mb-16">
             <h2 className="text-4xl font-bold text-white mb-4">
-              Aplicativos web e sistemas sob medida
+              Ecossistema DigiSat e aplicativo próprio
             </h2>
             <p className="text-lg text-gray-300 max-w-3xl">
-              Desenvolvemos aplicativos web e sistemas personalizados para o seu
-              negócio, integrando o PDV com gestão, relatórios, portais e outras
-              ferramentas em nuvem. No futuro, você encontrará aqui nossa loja
-              de aplicativos para contratação e download.
+              Além dos sistemas de gestão, o ecossistema DigiSat tem ferramentas
+              que agregam vendas e atendimento: Pedir Menu, Autoatendimento,
+              DePagar, B.I., WD Connect e Túnel DigiSat. E para salões de
+              beleza, a RDS desenvolveu o Salão Sync, aplicativo próprio de
+              agenda, caixa e comissões com plano grátis.
             </p>
           </div>
 
@@ -216,43 +217,40 @@ export default function Home() {
             {/* Card 1 */}
             <div className="bg-gradient-to-br from-slate-900 to-slate-800 p-8 rounded-xl border border-[#1f2937] hover:border-blue-500/70 hover:shadow-[0_0_18px_rgba(37,99,235,0.35)] transition-all">
               <h3 className="text-xl font-bold text-white mb-4">
-                Aplicativos web para gestão
+                Pedir Menu e Autoatendimento
               </h3>
               <p className="text-gray-300">
-                Sistemas em nuvem para acompanhar vendas, estoque, financeiro e
-                indicadores em tempo real.
+                Cardápio digital com robô no WhatsApp, integração iFood e totem de autoatendimento que reduz filas.
               </p>
             </div>
 
             {/* Card 2 */}
             <div className="bg-gradient-to-br from-slate-900 to-slate-800 p-8 rounded-xl border border-[#1f2937] hover:border-blue-500/70 hover:shadow-[0_0_18px_rgba(37,99,235,0.35)] transition-all">
               <h3 className="text-xl font-bold text-white mb-4">
-                Integração com sistemas existentes
+                DePagar, B.I. e WD Connect
               </h3>
               <p className="text-gray-300">
-                Integrações entre seu PDV, ERP, e-commerce e outros sistemas de
-                terceiros.
+                Boletos e Pix acompanhados em painel, dashboards de gestão e automação de WhatsApp integrada ao sistema.
               </p>
             </div>
 
             {/* Card 3 */}
             <div className="bg-gradient-to-br from-slate-900 to-slate-800 p-8 rounded-xl border border-[#1f2937] hover:border-blue-500/70 hover:shadow-[0_0_18px_rgba(37,99,235,0.35)] transition-all">
               <h3 className="text-xl font-bold text-white mb-4">
-                Desenvolvimento sob medida
+                Salão Sync, da RDS
               </h3>
               <p className="text-gray-300">
-                Projetos personalizados para necessidades específicas do seu
-                segmento ou operação.
+                Aplicativo para salões de beleza: agenda, clientes, caixa, comissões e lembretes automáticos. Comece grátis em go.salaosync.cloud.
               </p>
             </div>
           </div>
 
           <div className="text-center">
             <Link
-              href="/servicos"
+              href="/produtos"
               className="inline-block border-2 border-blue-500 text-blue-300 px-8 py-3 rounded-full font-semibold hover:bg-blue-950/40 hover:border-blue-300 transition-colors"
             >
-              Ver soluções em software
+              Ver sistemas e módulos
             </Link>
           </div>
         </div>

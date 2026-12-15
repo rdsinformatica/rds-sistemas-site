@@ -29,24 +29,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
             priority: 0.9,
         },
         {
-            url: `${baseUrl}/downloads`,
-            lastModified: new Date(),
-            changeFrequency: 'monthly',
-            priority: 0.7,
-        },
-        {
             url: `${baseUrl}/contato`,
             lastModified: new Date(),
             changeFrequency: 'yearly',
             priority: 0.7,
         },
         // Subrotas de produtos
-        {
-            url: `${baseUrl}/produtos/softclinica`,
-            lastModified: new Date(),
-            changeFrequency: 'monthly',
-            priority: 0.9,
-        },
         {
             url: `${baseUrl}/produtos/digisat-mei`,
             lastModified: new Date(),
