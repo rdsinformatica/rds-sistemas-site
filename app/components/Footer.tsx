@@ -2,7 +2,7 @@ import Link from 'next/link';
 import Image from 'next/image';
 
 export default function Footer() {
-    const email = "robertomoraes@rdssistemas.com";
+    const email = "rdsinformatica.rj@gmail.com";
     const whatsappNumber = "5521996737924";
     const whatsappDisplay = "(21) 99673-7924";
     const whatsappLink = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(
