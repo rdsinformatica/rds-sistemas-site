@@ -8,7 +8,7 @@ export const metadata: Metadata = {
 };
 
 export default function ContatoPage() {
-    const email = "robertomoraes@rdssistemas.com";
+    const email = "rdsinformatica.rj@gmail.com";
     const whatsappNumber = "5521996737924"; // DDI + DDD + número, só dígitos
     const whatsappDisplay = "(21) 99673-7924";
 
