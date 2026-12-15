@@ -173,7 +173,7 @@ export default function Footer() {
                 {/* Bottom Footer */}
                 <div className="border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center">
                     <p className="text-gray-400 text-sm">
-                        &copy; 2026 RDS SISTEMAS. Todos os direitos reservados.
+                        &copy; 2026 RDS Sistemas e Automação Comercial — CNPJ 24.213.205/0001-13. Todos os direitos reservados.
                     </p>
                     <ul className="flex gap-6 text-sm text-gray-400 mt-4 md:mt-0">
                         <li>
