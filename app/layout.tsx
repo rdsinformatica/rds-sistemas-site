@@ -34,7 +34,7 @@ export default function RootLayout({
 
         {/* Google Analytics GA4 */}
         <Script
-          src="https://www.googletagmanager.com/gtag/js?id=G-SE68V0BFHX"
+          src="https://www.googletagmanager.com/gtag/js?id=G-PPP9H03P00"
           strategy="afterInteractive"
         />
         <Script id="ga4-init" strategy="afterInteractive">
@@ -42,7 +42,27 @@ export default function RootLayout({
             window.dataLayer = window.dataLayer || [];
             function gtag(){dataLayer.push(arguments);}
             gtag('js', new Date());
-            gtag('config', 'G-SE68V0BFHX');
+            gtag('config', 'G-PPP9H03P00');
+          `}
+        </Script>
+
+        <Script id="ga4-events" strategy="afterInteractive">
+          {`
+            document.addEventListener('click', function (e) {
+              var a = e.target.closest && e.target.closest('a[href]');
+              if (!a || typeof gtag !== 'function') return;
+              var href = a.href || '';
+              var params = {
+                page_location: window.location.href,
+                link_url: href,
+                link_text: (a.textContent || '').trim().slice(0, 100)
+              };
+              if (href.indexOf('wa.me') !== -1 || href.indexOf('api.whatsapp.com') !== -1) {
+                gtag('event', 'clique_whatsapp', params);
+              } else if (href.indexOf('salaosync') !== -1) {
+                gtag('event', 'clique_salaosync', params);
+              }
+            });
           `}
         </Script>
       </head>
