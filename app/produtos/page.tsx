@@ -49,6 +49,7 @@ const sistemas: Item[] = [
             'Rastreabilidade de matérias-primas e produtos',
             'Integração com estoque, financeiro e vendas',
         ],
+        imagem: '/images/produtos/industrial.webp',
         link: '/produtos/digisat-administrador-industrial',
     },
     {
@@ -61,6 +62,7 @@ const sistemas: Item[] = [
             'Verticais de farmácia, posto e restaurante',
             'Relatórios gerenciais para decidir rápido',
         ],
+        imagem: '/images/produtos/gerencial.webp',
         link: '/produtos/digisat-gerencial',
     },
     {
@@ -73,6 +75,7 @@ const sistemas: Item[] = [
             'Emite cupom fiscal, NFC-e, SAT e NF-e',
             'Geração de SPED, Sintegra e EFD',
         ],
+        imagem: '/images/produtos/comercial.webp',
         link: '/produtos/digisat-comercial',
     },
     {
@@ -85,6 +88,7 @@ const sistemas: Item[] = [
             'Compras e vendas com emissão de NF-e',
             'Acompanhamento do faturamento anual do MEI',
         ],
+        imagem: '/images/produtos/mei.webp',
         link: '/produtos/digisat-mei',
     },
     {
@@ -97,6 +101,7 @@ const sistemas: Item[] = [
             'SPED, Sintegra, EFD e inventário em segundo plano',
             'NF-e de entrada importada por XML ou chave de acesso',
         ],
+        imagem: '/images/produtos/digisatweb.webp',
         link: '/produtos/digisatweb',
         video: 'https://www.instagram.com/reel/DcMiqJYvLf5/',
     },
@@ -110,6 +115,7 @@ const sistemas: Item[] = [
             'Entregas por Jadlog, Correios e Melhor Envio',
             'Integrado ao sistema de gestão DigiSat',
         ],
+        imagem: '/images/produtos/conecta.webp',
         link: '/produtos/conecta',
         video: 'https://www.instagram.com/reel/Dfp6tJ6v3B1/',
     },
@@ -180,15 +186,16 @@ const ecossistema: Item[] = [
         resumo:
             'Portal web para o contador acessar documentos e arquivos fiscais da empresa, como NF-e e SPED, sem pedir arquivo por arquivo.',
         bullets: ['Documentos fiscais sempre à mão', 'Menos troca de arquivos por e-mail', 'Fechamento do mês mais rápido'],
+        imagem: '/images/produtos/portal-contador.webp',
     },
 ];
 
 const setoriais = [
-    { nome: 'Farmácia', texto: 'Cadastro de medicamentos, pacientes, farmacêuticos e prescritores.' },
-    { nome: 'Posto de combustível', texto: 'Combustíveis e derivados, frentistas, abastecimentos do concentrador em tempo real e App Posto Mobile.' },
-    { nome: 'Restaurante', texto: 'Mesas, conta cliente, cardápio, delivery, integração iFood, App Restaurante Mobile e Módulo Menus.' },
-    { nome: 'Hotel', texto: 'Reservas, status e limpeza dos quartos, manutenção e produtos consumidos, com App Serviços de Quartos.' },
-    { nome: 'Pet shop', texto: 'Módulo próprio para a rotina de pet shops dentro do Administrador.' },
+    { nome: 'Farmácia', texto: 'Cadastro de medicamentos, pacientes, farmacêuticos e prescritores.', imagem: '/images/produtos/farmacia.webp' },
+    { nome: 'Posto de combustível', texto: 'Combustíveis e derivados, frentistas, abastecimentos do concentrador em tempo real e App Posto Mobile.', imagem: '/images/produtos/posto.webp' },
+    { nome: 'Restaurante', texto: 'Mesas, conta cliente, cardápio, delivery, integração iFood, App Restaurante Mobile e Módulo Menus.', imagem: '/images/produtos/restaurante.webp' },
+    { nome: 'Hotel', texto: 'Reservas, status e limpeza dos quartos, manutenção e produtos consumidos, com App Serviços de Quartos.', imagem: '/images/produtos/hotel.webp' },
+    { nome: 'Pet shop', texto: 'Módulo próprio para a rotina de pet shops dentro do Administrador.', imagem: '/images/produtos/petshop.webp' },
 ];
 
 function Card({ item }: { item: Item }) {
@@ -306,9 +313,12 @@ export default function Produtos() {
                     </p>
                     <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6">
                         {setoriais.map((s) => (
-                            <div key={s.nome} className="bg-white dark:bg-gray-800 rounded-lg shadow p-6">
-                                <h3 className="text-xl font-bold text-blue-600 dark:text-blue-400 mb-2">{s.nome}</h3>
-                                <p className="text-gray-700 dark:text-gray-400 leading-relaxed">{s.texto}</p>
+                            <div key={s.nome} className="bg-white dark:bg-gray-800 rounded-lg shadow overflow-hidden">
+                                <Image src={s.imagem} alt={s.nome} width={400} height={250} className="w-full h-44 object-cover" />
+                                <div className="p-6">
+                                    <h3 className="text-xl font-bold text-blue-600 dark:text-blue-400 mb-2">{s.nome}</h3>
+                                    <p className="text-gray-700 dark:text-gray-400 leading-relaxed">{s.texto}</p>
+                                </div>
                             </div>
                         ))}
                     </div>
@@ -319,6 +329,7 @@ export default function Produtos() {
                 <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
                     <span className="bg-emerald-500 text-white text-xs font-bold px-3 py-1 rounded-full">Aplicativo próprio RDS</span>
                     <h2 className="text-4xl font-bold text-white mt-4 mb-4">Salão Sync</h2>
+                    <Image src="/images/produtos/salao-sync.webp" alt="Salão Sync" width={1200} height={400} className="w-full h-56 md:h-72 object-cover rounded-lg mb-8" />
                     <p className="text-lg text-gray-300 max-w-3xl leading-relaxed mb-6">
                         O aplicativo da RDS para salões de beleza e profissionais da beleza: agenda,
                         clientes, serviços, caixa e comissões, com lembretes automáticos e bot de
@@ -346,6 +357,7 @@ export default function Produtos() {
             <section className="py-16 md:py-20 bg-white dark:bg-gray-950">
                 <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
                     <h2 className="text-4xl font-bold text-gray-900 dark:text-white mb-4">Equipamentos e suprimentos de automação</h2>
+                    <Image src="/images/produtos/equipamentos.webp" alt="Equipamentos e suprimentos de automação" width={1200} height={400} className="w-full h-56 md:h-72 object-cover rounded-lg mb-8" />
                     <p className="text-lg text-gray-700 dark:text-gray-400 mb-6">
                         Além dos sistemas, a RDS vende os equipamentos e suprimentos do ponto de venda,
                         com compatibilidade garantida com o seu sistema DigiSat.
