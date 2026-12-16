@@ -12,6 +12,7 @@ export default function Header() {
         { href: "/empresa", label: "Empresa" },
         { href: "/servicos", label: "Serviços" },
         { href: "/produtos", label: "Produtos" },
+        { href: "/downloads", label: "Downloads" },
     ];
 
     return (

@@ -59,6 +59,10 @@ export default function RootLayout({
               };
               if (href.indexOf('wa.me') !== -1 || href.indexOf('api.whatsapp.com') !== -1) {
                 gtag('event', 'clique_whatsapp', params);
+              } else if (href.indexOf('RDS-Diagnostico.exe') !== -1) {
+                gtag('event', 'download_rds_diagnostico', params);
+              } else if (href.indexOf('Exemplo-Relatorio-RDS-Diagnostico.pdf') !== -1) {
+                gtag('event', 'exemplo_relatorio_diagnostico', params);
               } else if (href.indexOf('salaosync') !== -1) {
                 gtag('event', 'clique_salaosync', params);
               }
