@@ -7,6 +7,7 @@ export const metadata: Metadata = {
 };
 
 const DOWNLOAD_EXE = 'https://downloads.187-77-40-91.sslip.io/RDS-Diagnostico.exe';
+const DOWNLOAD_DISTANT = 'https://downloads.187-77-40-91.sslip.io/distant-desktop.exe';
 const EXEMPLO_PDF = 'https://downloads.187-77-40-91.sslip.io/Exemplo-Relatorio-RDS-Diagnostico.pdf';
 const WHATSAPP = 'https://wa.me/5521996737924';
 const EMAIL = 'rdsinformatica.rj@gmail.com';
@@ -143,6 +144,66 @@ export default function Downloads() {
                 </div>
             </section>
 
+
+            {/* Suporte remoto */}
+            <section className="pb-16 md:pb-20">
+                <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+                    <div className="rounded-3xl border border-blue-900/60 bg-gradient-to-b from-[#032038] to-[#021526] p-6 sm:p-10 shadow-[0_0_40px_rgba(37,99,235,0.15)]">
+                        <span className="bg-blue-600 text-white text-xs font-bold px-3 py-1 rounded-full">Para atendimento</span>
+                        <h2 className="text-3xl md:text-4xl font-bold text-white mt-4 mb-2">Suporte Remoto RDS</h2>
+                        <p className="text-sm text-blue-300 font-semibold mb-4">Distant Desktop — acesso remoto para atendimento</p>
+                        <p className="text-gray-300 leading-relaxed mb-4">
+                            Vai receber suporte remoto da RDS e não tem nenhum programa de acesso instalado? Baixe o
+                            programa aqui, abra o arquivo — <strong className="text-white">não precisa instalar nada</strong> —
+                            e ele mostra um código na tela. Passe esse código para o Roberto pelo WhatsApp e,{' '}
+                            <strong className="text-white">com a sua permissão</strong>, ele acessa o seu computador para
+                            resolver o problema na hora, enquanto você acompanha tudo.
+                        </p>
+                        <p className="text-gray-300 leading-relaxed mb-8">
+                            É o programa Distant Desktop, uma ferramenta de acesso remoto usada pela RDS nos
+                            atendimentos. O acesso só acontece quando você abre o programa e informa o código — fechou
+                            o programa, o acesso termina.
+                        </p>
+                        <div className="grid grid-cols-1 md:grid-cols-3 gap-5 mb-8">
+                            <div className="rounded-2xl border border-[#1f2937] bg-[#020617]/60 p-5">
+                                <span className="inline-flex h-9 w-9 items-center justify-center rounded-full bg-blue-600 text-white font-bold mb-3">1</span>
+                                <h3 className="text-white font-semibold mb-2">Baixe e abra</h3>
+                                <p className="text-sm text-gray-400 leading-relaxed">Clique no botão de download e abra o arquivo. Não precisa instalar: ele abre direto.</p>
+                            </div>
+                            <div className="rounded-2xl border border-[#1f2937] bg-[#020617]/60 p-5">
+                                <span className="inline-flex h-9 w-9 items-center justify-center rounded-full bg-blue-600 text-white font-bold mb-3">2</span>
+                                <h3 className="text-white font-semibold mb-2">Veja o seu código</h3>
+                                <p className="text-sm text-gray-400 leading-relaxed">O programa mostra um código/ID na tela. É ele que libera o acesso ao seu computador.</p>
+                            </div>
+                            <div className="rounded-2xl border border-[#1f2937] bg-[#020617]/60 p-5">
+                                <span className="inline-flex h-9 w-9 items-center justify-center rounded-full bg-blue-600 text-white font-bold mb-3">3</span>
+                                <h3 className="text-white font-semibold mb-2">Passe no WhatsApp</h3>
+                                <p className="text-sm text-gray-400 leading-relaxed">Envie o código para a RDS no WhatsApp (21) 99673-7924 e acompanhe o atendimento ao vivo.</p>
+                            </div>
+                        </div>
+                        <div className="flex flex-col sm:flex-row gap-4">
+                            <a
+                                href={DOWNLOAD_DISTANT}
+                                className="inline-flex items-center justify-center px-8 py-4 rounded-full font-bold text-white bg-blue-600 hover:bg-blue-500 shadow-[0_0_22px_rgba(37,99,235,0.7)] hover:shadow-[0_0_30px_rgba(59,130,246,0.9)] transition-all"
+                            >
+                                ⬇ Baixar o programa de suporte
+                            </a>
+                            <a
+                                href={WHATSAPP}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="inline-flex items-center justify-center px-8 py-4 rounded-full font-semibold border border-emerald-400 text-emerald-300 hover:bg-emerald-950/40 transition-colors"
+                            >
+                                Enviar o código no WhatsApp
+                            </a>
+                        </div>
+                        <p className="text-sm text-gray-400 mt-5">
+                            Distant Desktop versão 4.3 · 16 MB · Windows · Sem instalação · Baixe sempre desta página oficial da RDS
+                        </p>
+                    </div>
+                </div>
+            </section>
+
             {/* Como funciona */}
             <section className="py-6 md:py-10">
                 <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -192,7 +253,7 @@ export default function Downloads() {
                     <div className="rounded-3xl border border-[#1f2937] bg-[#021526] p-8 sm:p-10">
                         <h2 className="text-2xl font-bold text-white mb-4">Mais ferramentas a caminho</h2>
                         <p className="text-gray-300 leading-relaxed mb-8">
-                            Esta área vai reunir as próximas ferramentas da RDS. Precisa de algum arquivo, instalador ou
+                            Esta área reúne as ferramentas da RDS e vai receber as próximas. Precisa de algum arquivo, instalador ou
                             atualização do seu sistema agora? Fale com a RDS no WhatsApp{' '}
                             <strong className="text-white">(21) 99673-7924</strong> ou pelo e-mail{' '}
                             <a href={`mailto:${EMAIL}`} className="text-blue-300 hover:text-blue-200">
