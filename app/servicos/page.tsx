@@ -1,5 +1,8 @@
 import { Metadata } from 'next';
-import BannerCarousel from '../components/BannerCarousel';
+import Image from 'next/image';
+import Link from 'next/link';
+
+const WHATSAPP = 'https://wa.me/5521996737924';
 
 export const metadata: Metadata = {
     title: 'Serviços em Automação Comercial, PDV e Suporte Técnico | RDS SISTEMAS',
@@ -13,8 +16,6 @@ export const metadata: Metadata = {
 };
 
 export default function Servicos() {
-    const bannerImages = ['/banners/serviços/banner1.png'];
-
     const servicos = [
         {
             title: 'Consultoria Estratégica',
@@ -55,23 +56,48 @@ export default function Servicos() {
     ];
 
     return (
-        <main className="w-full pt-20 md:pt-1 bg-[#020617]">
-            {/* ============ BANNER CAROUSEL (FULL WIDTH) ============ */}
-            <section className="w-screen">
-                <BannerCarousel images={bannerImages} />
-            </section>
-
-            {/* ============ SEÇÃO 1: TÍTULO INTRODUTÓRIO ============ */}
-            <section className="bg-[#021526] pt-16 md:pt-20 pb-12 md:pb-16 border-b border-[#1f2937]">
-                <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-                    <h1 className="text-4xl md:text-5xl font-bold text-white mb-6">
-                        Nossos Serviços
-                    </h1>
-                    <p className="text-lg md:text-xl text-gray-300 max-w-3xl leading-relaxed">
-                        Oferecemos serviços especializados em automação comercial, PDV, emissão fiscal
-                        e suporte técnico para manter o seu negócio funcionando com segurança e
-                        produtividade todos os dias.
-                    </p>
+        <main className="w-full bg-white text-slate-700">
+            {/* ============ HERÓI ============ */}
+            <section className="relative w-full overflow-hidden bg-[#0b2239]">
+                <Image
+                    src="/images/servicos/heroi-suporte-remoto.webp"
+                    alt="Técnico com headset prestando suporte remoto a clientes da RDS Sistemas"
+                    width={2048}
+                    height={896}
+                    priority
+                    className="absolute inset-0 h-full w-full object-cover"
+                />
+                <div className="absolute inset-0 bg-gradient-to-r from-[#081c30]/95 via-[#081c30]/80 to-[#081c30]/20" />
+                <div className="relative max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-20 md:py-28">
+                    <div className="max-w-2xl">
+                        <p className="text-sm md:text-base font-semibold uppercase tracking-widest text-sky-200 mb-4">
+                            Serviços RDS Sistemas
+                        </p>
+                        <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-6 leading-tight">
+                            Nossos Serviços
+                        </h1>
+                        <p className="text-lg md:text-xl text-slate-100 mb-8 leading-relaxed">
+                            Oferecemos serviços especializados em automação comercial, PDV, emissão fiscal
+                            e suporte técnico para manter o seu negócio funcionando com segurança e
+                            produtividade todos os dias.
+                        </p>
+                        <div className="flex flex-col sm:flex-row gap-4">
+                            <a
+                                href={WHATSAPP}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="inline-flex items-center justify-center px-8 py-3 rounded-full text-base md:text-lg font-semibold text-white bg-green-600 hover:bg-green-500 transition-colors"
+                            >
+                                Falar no WhatsApp
+                            </a>
+                            <Link
+                                href="/contato"
+                                className="inline-flex items-center justify-center px-8 py-3 rounded-full text-base md:text-lg font-semibold border border-white/70 text-white hover:bg-white/10 transition-colors"
+                            >
+                                Falar com a RDS SISTEMAS
+                            </Link>
+                        </div>
+                    </div>
                 </div>
             </section>
 

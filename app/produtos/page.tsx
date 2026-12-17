@@ -1,7 +1,6 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import Image from 'next/image';
-import BannerCarousel from '../components/BannerCarousel';
 
 export const metadata: Metadata = {
     title: 'Sistemas DigiSat, Módulos e Equipamentos | RDS SISTEMAS',
@@ -250,26 +249,53 @@ function Card({ item }: { item: Item }) {
 
 export default function Produtos() {
     return (
-        <main className="w-full pt-20 md:pt-1 bg-[#020617]">
-            <section className="w-screen">
-                <BannerCarousel images={['/banners/produtos/banner1.png']} />
-            </section>
-
-            <section className="bg-[#021526] pt-16 md:pt-20 pb-12 md:pb-16 border-b border-[#1f2937]">
-                <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
-                    <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-6">
-                        Sistemas DigiSat e soluções RDS para o seu negócio
-                    </h1>
-                    <p className="text-lg md:text-xl text-gray-300 max-w-3xl leading-relaxed">
-                        A RDS SISTEMAS é revenda autorizada DigiSat: implantamos, configuramos,
-                        treinamos sua equipe e damos suporte técnico remoto. A linha é cumulativa —
-                        cada sistema tem tudo do anterior e acrescenta o que o seu porte de empresa
-                        passa a precisar: MEI, Comercial, Gerencial, Administrador e Industrial.
-                    </p>
+        <main className="w-full bg-white text-slate-700">
+            {/* ============ HERÓI ============ */}
+            <section className="relative w-full overflow-hidden bg-[#0b2239]">
+                <Image
+                    src="/images/produtos/heroi-pdv-varejo.webp"
+                    alt="Balcão de varejo brasileiro com frente de caixa (PDV) em operação"
+                    width={2048}
+                    height={896}
+                    priority
+                    className="absolute inset-0 h-full w-full object-cover"
+                />
+                <div className="absolute inset-0 bg-gradient-to-r from-[#081c30]/95 via-[#081c30]/80 to-[#081c30]/20" />
+                <div className="relative max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-20 md:py-28">
+                    <div className="max-w-2xl">
+                        <p className="text-sm md:text-base font-semibold uppercase tracking-widest text-sky-200 mb-4">
+                            Revenda autorizada DigiSat
+                        </p>
+                        <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-6 leading-tight">
+                            Sistemas DigiSat e soluções RDS para o seu negócio
+                        </h1>
+                        <p className="text-lg md:text-xl text-slate-100 mb-8 leading-relaxed">
+                            A RDS SISTEMAS é revenda autorizada DigiSat: implantamos, configuramos,
+                            treinamos sua equipe e damos suporte técnico remoto. A linha é cumulativa —
+                            cada sistema tem tudo do anterior e acrescenta o que o seu porte de empresa
+                            passa a precisar: MEI, Comercial, Gerencial, Administrador e Industrial.
+                        </p>
+                        <div className="flex flex-col sm:flex-row gap-4">
+                            <a
+                                href={WHATSAPP}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="inline-flex items-center justify-center px-8 py-3 rounded-full text-base md:text-lg font-semibold text-white bg-green-600 hover:bg-green-500 transition-colors"
+                            >
+                                Falar no WhatsApp
+                            </a>
+                            <a
+                                href="#sistemas"
+                                className="inline-flex items-center justify-center px-8 py-3 rounded-full text-base md:text-lg font-semibold border border-white/70 text-white hover:bg-white/10 transition-colors"
+                            >
+                                Ver os sistemas
+                            </a>
+                        </div>
+                    </div>
                 </div>
             </section>
 
-            <section className="py-16 md:py-20 bg-slate-50 dark:bg-gray-900">
+            <section id="sistemas" className="py-16 md:py-20 bg-slate-50 dark:bg-gray-900">
                 <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
                     <h2 className="text-4xl font-bold text-gray-900 dark:text-white mb-4">Sistemas de gestão DigiSat</h2>
                     <p className="text-lg text-gray-700 dark:text-gray-400 max-w-3xl">
