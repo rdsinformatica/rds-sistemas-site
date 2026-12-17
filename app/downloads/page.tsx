@@ -8,6 +8,7 @@ export const metadata: Metadata = {
 
 const DOWNLOAD_EXE = 'https://downloads.187-77-40-91.sslip.io/RDS-Diagnostico.exe';
 const DOWNLOAD_DISTANT = 'https://downloads.187-77-40-91.sslip.io/distant-desktop.exe';
+const DIGISAT_INSTALADOR = 'https://downloads.digisat.com.br/downloads/2.0.26348.4/DigisatInstalador.exe';
 const EXEMPLO_PDF = 'https://downloads.187-77-40-91.sslip.io/Exemplo-Relatorio-RDS-Diagnostico.pdf';
 const WHATSAPP = 'https://wa.me/5521996737924';
 const EMAIL = 'rdsinformatica.rj@gmail.com';
@@ -199,6 +200,42 @@ export default function Downloads() {
                         </div>
                         <p className="text-sm text-gray-400 mt-5">
                             Distant Desktop versão 4.3 · 16 MB · Windows · Sem instalação · Baixe sempre desta página oficial da RDS
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            {/* Instalador DigiSat */}
+            <section className="pb-16 md:pb-20">
+                <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+                    <div className="rounded-3xl border border-blue-900/60 bg-gradient-to-b from-[#032038] to-[#021526] p-6 sm:p-10 shadow-[0_0_40px_rgba(37,99,235,0.15)]">
+                        <span className="bg-blue-600 text-white text-xs font-bold px-3 py-1 rounded-full">Para clientes RDS</span>
+                        <h2 className="text-3xl md:text-4xl font-bold text-white mt-4 mb-2">Instalador DigiSat</h2>
+                        <p className="text-sm text-blue-300 font-semibold mb-4">Sistema Administrador DigiSat — instalador oficial</p>
+                        <p className="text-gray-300 leading-relaxed mb-8">
+                            Precisa instalar ou reinstalar o seu sistema DigiSat? Baixe o instalador oficial direto
+                            da DigiSat pelo botão abaixo. A RDS é revenda autorizada DigiSat: fazemos a implantação,
+                            a configuração, o treinamento e o suporte do sistema na sua empresa. Se precisar de ajuda
+                            com a instalação, fale com a gente no WhatsApp <strong className="text-white">(21) 99673-7924</strong>.
+                        </p>
+                        <div className="flex flex-col sm:flex-row gap-4">
+                            <a
+                                href={DIGISAT_INSTALADOR}
+                                className="inline-flex items-center justify-center px-8 py-4 rounded-full font-bold text-white bg-blue-600 hover:bg-blue-500 shadow-[0_0_22px_rgba(37,99,235,0.7)] hover:shadow-[0_0_30px_rgba(59,130,246,0.9)] transition-all"
+                            >
+                                ⬇ Baixar o instalador DigiSat
+                            </a>
+                            <a
+                                href={WHATSAPP}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="inline-flex items-center justify-center px-8 py-4 rounded-full font-semibold border border-emerald-400 text-emerald-300 hover:bg-emerald-950/40 transition-colors"
+                            >
+                                Pedir ajuda na instalação
+                            </a>
+                        </div>
+                        <p className="text-sm text-gray-400 mt-5">
+                            Instalador oficial DigiSat · Versão 2.0.26348.4 · Windows · Hospedado pela DigiSat
                         </p>
                     </div>
                 </div>
